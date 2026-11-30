@@ -1,0 +1,9 @@
+project: savantenvs/astrometry.net
+target: fuzz_engine_config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_engine_config/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_engine_config
+    libfuzzer: true
+    timeout: 5

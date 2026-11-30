@@ -1,0 +1,9 @@
+project: savantenvs/astrometry.net
+target: fuzz_kdtree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kdtree/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kdtree
+    libfuzzer: true
+    timeout: 5

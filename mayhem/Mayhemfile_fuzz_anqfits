@@ -1,0 +1,9 @@
+project: savantenvs/astrometry.net
+target: fuzz_anqfits
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_anqfits/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_anqfits
+    libfuzzer: true
+    timeout: 5

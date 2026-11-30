@@ -1,0 +1,9 @@
+project: savantenvs/astrometry.net
+target: fuzz_wcs_pv2sip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wcs_pv2sip/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_wcs_pv2sip
+    libfuzzer: true
+    timeout: 5
